@@ -1,6 +1,11 @@
 # Java / Maven
 target/
 backend/target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
 
 # React / Node
 node_modules/
@@ -19,6 +24,8 @@ frontend/dist/
 
 # Logs
 *.log
+hs_err_pid*
+replay_pid*
 
 # OS
 .DS_Store
