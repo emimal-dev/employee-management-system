@@ -35,6 +35,10 @@ This application helps manage employee information through a simple and user-fri
 - REST API integration
 - MySQL database integration
 
+## 📸 Project Screenshot
+
+![Employee Management System Dashboard](screenshots/dashboard.png)
+
 ## 📁 Project Structure
 
 ```text
